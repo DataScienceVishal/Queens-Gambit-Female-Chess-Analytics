@@ -1,0 +1,13 @@
+[project]
+name = "queens-gambit-female-chess-analytics"
+version = "0.1.0"
+description = "Analysis of female chess players' careers, federations, and online activity using FIDE and chess.com data (Feb 2015 - Nov 2024)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "matplotlib>=3.8",
+    "jupyter>=1.0",
+]
