@@ -163,7 +163,7 @@ Pandas reads gzipped CSVs natively, so no separate decompression step is require
 ### Option A — with `uv` (recommended, matches the project's `pyproject.toml`)
 
 ```bash
-git clone https://github.com/<your-username>/Queens-Gambit-Female-Chess-Analytics.git
+git clone https://github.com/DataScienceVishal/Queens-Gambit-Female-Chess-Analytics.git
 cd Queens-Gambit-Female-Chess-Analytics
 
 uv sync                                # creates .venv and installs pinned deps
