@@ -173,7 +173,7 @@ uv run jupyter lab notebooks/queens_gambit_analysis.ipynb
 ### Option B — with plain `pip`
 
 ```bash
-git clone https://github.com/<your-username>/Queens-Gambit-Female-Chess-Analytics.git
+git clone https://github.com/DataScienceVishal/Queens-Gambit-Female-Chess-Analytics.git
 cd Queens-Gambit-Female-Chess-Analytics
 
 python3 -m venv .venv
